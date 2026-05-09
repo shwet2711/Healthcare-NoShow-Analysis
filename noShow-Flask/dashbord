@@ -1,0 +1,103 @@
+<!-- 🧱 STEP 1: Publish Power BI Report to Web
+In Power BI Desktop
+
+Open your dashboard
+
+Click File → Embed report → Publish to web
+
+Click Create embed code
+
+Copy the iframe code
+
+Example:
+
+<iframe title="NoShow Dashboard"
+width="1140"
+height="541"
+src="https://app.powerbi.com/view?r=XXXXXXXXXXXXXXXX"
+frameborder="0"
+allowFullScreen="true"></iframe>
+
+
+⚠️ Important
+
+Data becomes public
+
+OK for academic projects
+
+🧱 STEP 2: Create Flask Template for Dashboard
+📁 Folder Structure
+noShow-Flask/
+│
+├── app.py
+├── templates/
+│   ├── index.html
+│   └── dashboard.html
+├── static/
+│   └── style.css
+
+🧱 STEP 3: Create dashboard.html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Healthcare No-Show Dashboard</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f4f6f9;
+            text-align: center;
+        }
+        iframe {
+            border-radius: 12px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<h1>📊 Healthcare Appointment No-Show Dashboard</h1>
+<p>Interactive Power BI Analytics</p>
+
+<iframe
+    title="NoShow Dashboard"
+    width="1100"
+    height="600"
+    src="https://app.powerbi.com/view?r=YOUR_EMBED_LINK"
+    frameborder="0"
+    allowFullScreen="true">
+</iframe>
+
+</body>
+</html>
+
+
+📌 Replace YOUR_EMBED_LINK with Power BI link only (not full iframe).
+
+🧱 STEP 4: Connect Dashboard Route in Flask (app.py)
+
+Add this 👇
+
+from flask import Flask, render_template
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return render_template("index.html")
+
+@app.route("/dashboard")
+def dashboard():
+    return render_template("dashboard.html")
+
+if __name__ == "__main__":
+    app.run(debug=True)
+
+🧱 STEP 5: Add Button to Navigate Dashboard
+
+In index.html add:
+
+<a href="/dashboard">
+    <button style="padding:12px 25px; font-size:16px;">
+        View Analytics Dashboard
+    </button>
+</a> -->

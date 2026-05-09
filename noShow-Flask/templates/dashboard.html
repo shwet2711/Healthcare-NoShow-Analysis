@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>No-Show Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1 class="title">📊 No-Show Analytics Dashboard</h1>
+
+<div class="kpi">
+    <div class="card">
+        <h3>Total Appointments</h3>
+        <h2>{{ total_appointments }}</h2>
+    </div>
+    <div class="card">
+        <h3>Total No-Shows</h3>
+        <h2>{{ total_noshows }}</h2>
+    </div>
+    <div class="card">
+        <h3>No-Show Rate</h3>
+        <h2>{{ noshow_rate }}%</h2>
+    </div>
+</div>
+
+<div class="chart">
+    {{ gender_chart | safe }}
+</div>
+
+<div class="chart">
+    {{ age_chart | safe }}
+</div>
+
+<div class="chart">
+    {{ sms_chart | safe }}
+</div>
+
+<div class="chart">
+    {{ wait_chart | safe }}
+</div>
+
+</body>
+</html>

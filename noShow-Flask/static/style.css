@@ -1,0 +1,140 @@
+/* body {
+    background: linear-gradient(120deg, #e3f2fd, #ffffff);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.card {
+    border-radius: 15px;
+}
+
+h2 {
+    font-weight: 600;
+}
+
+.form-label {
+    font-weight: 500;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+    border-radius: 10px;
+}
+
+.alert {
+    font-size: 1.2rem;
+    font-weight: bold;
+} */
+
+/* ===============================
+   GLOBAL STYLES
+================================ */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(120deg, #e3f2fd, #ffffff);
+    margin: 0;
+    padding: 20px;
+}
+
+/* ===============================
+   CONTAINER / LAYOUT
+================================ */
+
+.container {
+    background: white;
+    padding: 40px;
+    width: 60%;
+    margin: 100px auto;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* ===============================
+   HEADINGS & TEXT
+================================ */
+
+h1, h2 {
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+p {
+    font-size: 18px;
+    color: #555;
+}
+
+/* ===============================
+   BUTTONS
+================================ */
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    color: rgb(27, 33, 57);
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.btn-primary {
+    background-color: #0d6efd;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+}
+
+.btn:hover {
+    opacity: 0.95;
+}
+
+/* ===============================
+   FORM ELEMENTS
+================================ */
+
+.form-label {
+    font-weight: 500;
+}
+
+/* ===============================
+   CARDS & KPI SECTIONS
+================================ */
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.kpi {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 40px;
+}
+
+.kpi .card {
+    width: 25%;
+}
+
+/* ===============================
+   CHART SECTIONS
+================================ */
+
+.chart {
+    background: white;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+}
+
+/* ===============================
+   ALERTS
+================================ */
+
+.alert {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
